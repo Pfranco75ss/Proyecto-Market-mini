@@ -1,0 +1,9 @@
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\C#\Solucion_Minimarket\Sol_Minimarket.Datos\bin\Debug\Sol_Minimarket.Datos.dll
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\C#\Solucion_Minimarket\Sol_Minimarket.Datos\bin\Debug\Sol_Minimarket.Datos.pdb
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\C#\Solucion_Minimarket\Sol_Minimarket.Datos\bin\Debug\Sol_Minimarket.Entidades.dll
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\C#\Solucion_Minimarket\Sol_Minimarket.Datos\bin\Debug\Sol_Minimarket.Entidades.pdb
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\C#\Solucion_Minimarket\Sol_Minimarket.Datos\obj\Debug\Sol_Minimarket.Datos.csproj.AssemblyReference.cache
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\C#\Solucion_Minimarket\Sol_Minimarket.Datos\obj\Debug\Sol_Minimarket.Datos.csproj.CoreCompileInputs.cache
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\C#\Solucion_Minimarket\Sol_Minimarket.Datos\obj\Debug\Sol_Mini.4D3C827C.Up2Date
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\C#\Solucion_Minimarket\Sol_Minimarket.Datos\obj\Debug\Sol_Minimarket.Datos.dll
+H:\Tecnologia\Ejercicios de programación\Practicas de programación\C#\Solucion_Minimarket\Sol_Minimarket.Datos\obj\Debug\Sol_Minimarket.Datos.pdb
